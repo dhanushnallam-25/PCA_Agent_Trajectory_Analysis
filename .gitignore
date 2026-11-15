@@ -1,0 +1,21 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Notebook/runtime outputs and downloaded/generated data
+matm_alfworld_eval_features.csv
+pca_scores.csv
+pca_variance.csv
+classical_quantum_comparison.csv
+quantum_measurements.csv
+data/raw/
+data/processed/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
